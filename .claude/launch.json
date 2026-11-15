@@ -1,0 +1,23 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "luvares-frontend",
+      "runtimeExecutable": "npm",
+      "runtimeArgs": ["run", "dev", "--", "--port", "5173", "--strictPort"],
+      "port": 5173
+    },
+    {
+      "name": "inquire",
+      "runtimeExecutable": "npm",
+      "runtimeArgs": ["--prefix", "../inquire-booking", "run", "dev"],
+      "port": 5183
+    },
+    {
+      "name": "inquire-home",
+      "runtimeExecutable": "npm",
+      "runtimeArgs": ["--prefix", "../inquire-home", "run", "dev"],
+      "port": 5184
+    }
+  ]
+}
